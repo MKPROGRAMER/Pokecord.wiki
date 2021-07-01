@@ -1,6 +1,3 @@
-                                                            **### Welcome to the Pokecord bots wiki.**
-***
-
  ## **Discord bot**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
  Discord bots are AIs that can perform a number of useful automated tasks and bot commands on your server, such as welcoming new members, moderating 
