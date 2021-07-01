@@ -1,9 +1,9 @@
  ## **Discord bot**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
- Discord bots are AIs that can perform a number of useful automated tasks and bot commands on your server, such as welcoming new members, moderating 
- content, and banning rule breakers. You can use bot commands to add music, memes, games, and other content to your server. 
+Discord bots are AIs that can perform a number of useful automated tasks and bot commands on your server, such as welcoming new members, moderating 
+content, and banning rule breakers. You can use bot commands to add music, memes, games, and other content to your server. 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
- ## **How to Get Bots on Discord Bot List**
+## **How to Get Bots on Discord Bot List**
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 When you want to add bots to Discord, first consider what kind of bot you want on your server. Are you looking for a moderation bot, a bot for music, or something else? You can find several websites that include a Discord bot list for suggestions. The top Discord bot list website is top.gg. Later in this article, we will discuss how to get bots on Discord on top.gg.
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
